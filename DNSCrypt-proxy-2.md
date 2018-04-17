@@ -35,6 +35,6 @@ If you installed DNSCrypt-proxy on a router or you have DHCP is enabled than you
 
 ## Network devices configuration
 
-https://1.1.1.1/#setup-instructions has some good instructions on how to change your dns settings to point to a custom dns server. Instead of 1.1.1.1 you need to type in your Synology's IP address. e.g. `192.168.1.1`
+https://1.1.1.1/#setup-instructions has some good instructions on how to change your dns settings to point to a custom dns server. Instead of 1.1.1.1 you need to use your Synology's IP address. e.g. `192.168.1.1`
 
 
