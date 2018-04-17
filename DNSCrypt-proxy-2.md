@@ -1,5 +1,5 @@
 ## Introduction
-[DNSCrypt-proxy](https://github.com/jedisct1/dnscrypt-proxy) is a DNS proxy that implements the [dnscrypt](https://dnscrypt.info/protocol) and (DNS-over-HTTPS (doh))[https://tools.ietf.org/html/draft-ietf-doh-dns-over-https] protocols
+[DNSCrypt-proxy](https://github.com/jedisct1/dnscrypt-proxy) is a DNS proxy that implements the [dnscrypt](https://dnscrypt.info/protocol) and [DNS-over-HTTPS (doh)](https://tools.ietf.org/html/draft-ietf-doh-dns-over-https) protocols
 
 ## Installation
 
