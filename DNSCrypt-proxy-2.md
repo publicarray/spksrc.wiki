@@ -26,7 +26,7 @@ If you installed DNSCrypt-proxy on a router or you have DHCP is enabled than you
 * [Enable ssh](https://www.synology.com/en-global/knowledgebase/SRM/help/SRM/RouterApp/admin_services#t1_1)
 * ssh into the device
   * `ssh root@192.168.1.1`
-* Add `127.0.0.1#{Port-Number} to the `/etc/dhcpd/dhcpd.conf` file
+* Add `127.0.0.1#{Port-Number}` to the `/etc/dhcpd/dhcpd.conf` file
   * `echo "server=127.0.0.1#1054" >> /etc/dhcpd/dhcpd.conf` 
 * Restart dnsmasq
   * `ps | grep /etc/dhcpd/dhcpd.conf`
