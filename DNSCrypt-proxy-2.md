@@ -4,6 +4,7 @@
 ## Installation
 
 For the NAS devices please follow the instructions here: https://synocommunity.com/
+
 On routers you need to download the spk file for correct [architecture](https://github.com/SynoCommunity/spksrc/wiki/Architecture-per-Synology-model). The spk files can be found here: https://github.com/publicarray/spksrc/releases. Next you need to change the trust level in your Package Center settings to `Any publisher`. If you have the know how I suggest unzipping and inspecting scripts inside spk file first before installing to make sure there is nothing malicious. Finally click the 'Manual Install' button and Install the spk file.
 
  * RT2600ac = ipq806x
