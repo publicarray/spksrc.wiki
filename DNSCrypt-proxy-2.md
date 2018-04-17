@@ -13,9 +13,9 @@ On routers you need to download the spk file for correct [architecture](https://
 
 ![](https://user-images.githubusercontent.com/5497998/38861183-47b6694c-4275-11e8-88d8-6488ad928092.png)
 
-Listen Addresses: List of local addresses and ports to listen to. Can be IPv4 and/or IPv6.
-IPv6 Servers: Use servers reachable over IPv6 -- Do not enable if you don't have IPv6 connectivity
-Server Names: List of [servers](https://dnscrypt.info/public-servers) to use. If empty, all registered servers matching the require_* filters will be used, The proxy will automatically pick the fastest, working servers from the list.
+- Listen Addresses: List of local addresses and ports to listen to. Can be IPv4 and/or IPv6.
+- IPv6 Servers: Use servers reachable over IPv6 -- Do not enable if you don't have IPv6 connectivity
+- Server Names: List of [servers](https://dnscrypt.info/public-servers) to use. If empty, all registered servers matching the require_* filters will be used, The proxy will automatically pick the fastest, working servers from the list.
 
 If you don't have the DNS Server package installed and DHCP is off (if you are don't know what DHCP is and you installed DNSCrypt-proxy on a NAS, chances are that it is off) I suggest to change the port to 53 e.g. `'0.0.0.0:53'`
 
