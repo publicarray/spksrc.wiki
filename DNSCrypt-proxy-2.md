@@ -22,7 +22,7 @@ If you don't have the DNS Server package installed and DHCP is off (if you are d
 
 If you installed DNSCrypt-proxy on a router or you have DHCP is enabled than you have the option of making all local network devices point to DNSCrypt-proxy. Unfortunately there is to GUI way to do this at the moment and it will reset again if the local network settings in the router are changed. If you still like to continue here are the instructions:
 
-* Make sure DNSCrypt-proxy the IP is set to 127.0.0.1
+* Make sure that DNSCrypt-proxy is listening on the localhost IP: `127.0.0.1` and is on a port higher than 1024
 * [Enable ssh](https://www.synology.com/en-global/knowledgebase/SRM/help/SRM/RouterApp/admin_services#t1_1)
 * ssh into the device
   * `ssh root@192.168.1.1`
