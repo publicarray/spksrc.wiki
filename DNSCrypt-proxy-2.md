@@ -3,6 +3,8 @@
 
 ## Installation
 
+**NOTE: This package is incompatible with the DNS server package from Synology!**
+
 For the NAS devices please follow the instructions here: https://synocommunity.com/
 
 On routers you need to download the spk file for correct [architecture](https://github.com/SynoCommunity/spksrc/wiki/Architecture-per-Synology-model). The spk files can be found here: https://github.com/publicarray/spksrc/releases. Next you need to change the trust level in your Package Center settings to `Any publisher`. If you have the know how I suggest unzipping and inspecting the scripts inside of the spk file. This is to make sure that there is nothing malicious going on. Finally click the 'Manual Install' button in the Package Center and Install the spk file.
