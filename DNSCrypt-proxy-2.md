@@ -12,14 +12,19 @@ On routers you need to download the spk file for correct [architecture](https://
  * RT2600ac = ipq806x
  * RT1900ac = northstarplus
 
+![](https://user-images.githubusercontent.com/5497998/39400962-bc420c60-4b7d-11e8-91e9-7ce51a65e755.png)
+
+- **Listen Addresses**: List of local addresses and ports to listen to. Can be IPv4 and/or IPv6.
+- **IPv6 Servers**: Use servers reachable over IPv6 -- Do not enable if you don't have IPv6 connectivity
+- **Server Names**: List of [servers](https://dnscrypt.info/public-servers) to use. If empty, all registered servers matching the `require_*` filters will be used, The proxy will automatically pick the fastest, working servers from the list.
+
 ## Configuration
 
-![](https://user-images.githubusercontent.com/5497998/38861183-47b6694c-4275-11e8-88d8-6488ad928092.png)
+![](https://user-images.githubusercontent.com/5497998/39400963-bc7436a4-4b7d-11e8-86ad-2c4835b5733b.png)
 
-- Listen Addresses: List of local addresses and ports to listen to. Can be IPv4 and/or IPv6.
-- IPv6 Servers: Use servers reachable over IPv6 -- Do not enable if you don't have IPv6 connectivity
-- Server Names: List of [servers](https://dnscrypt.info/public-servers) to use. If empty, all registered servers matching the require_* filters will be used, The proxy will automatically pick the fastest, working servers from the list.
+- **Generate Blacklist**: will fetch provided lists and update the var/blacklist.txt file using the [generate-domains-blacklist.py](https://github.com/jedisct1/dnscrypt-proxy/wiki/Public-blacklists) script
+- **Save**: Saves the file to disk. You need to manually restart DNSCrypt-proxy to apply changes
 
-## Network devices configuration
+## Optional: Network devices configuration
 
-https://1.1.1.1/#setup-instructions has some good instructions on how to change your dns settings to point to a custom dns server. Instead of 1.1.1.1 you need to use your Synology's IP address. e.g. `192.168.1.1`
+[Cloudflare](https://1.1.1.1/#setup-instructions) has some good instructions on how to change your dns settings to point to a custom dns server. Instead of `1.1.1.1` you need to use your Synology's IP address. e.g. `192.168.1.1`
