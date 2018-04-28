@@ -20,10 +20,6 @@ On routers you need to download the spk file for correct [architecture](https://
 - IPv6 Servers: Use servers reachable over IPv6 -- Do not enable if you don't have IPv6 connectivity
 - Server Names: List of [servers](https://dnscrypt.info/public-servers) to use. If empty, all registered servers matching the require_* filters will be used, The proxy will automatically pick the fastest, working servers from the list.
 
-~~If you don't have the DNS Server package installed and DHCP is off (if you don't know what DHCP is and you installed DNSCrypt-proxy on a NAS, chances are that it is off) than I suggest to change the port to 53 e.g. `'0.0.0.0:53'`~~ Default port is now 53.
-
-~~If you installed DNSCrypt-proxy on a router or you have DHCP is enabled than you have the option of making all local network devices point to DNSCrypt-proxy. Unfortunately there is to GUI way to do this at the moment. If you still like to continue here are the instructions:~~ It's now automated.
-
 ## Network devices configuration
 
 https://1.1.1.1/#setup-instructions has some good instructions on how to change your dns settings to point to a custom dns server. Instead of 1.1.1.1 you need to use your Synology's IP address. e.g. `192.168.1.1`
