@@ -31,7 +31,7 @@ On routers you need to download the spk file for the correct [architecture](http
 
 ## Optional: On your devices test that everything is working as expected.
 
-1. Run `dig @yourSynologyIP -p53 resolver.dnscrypt.info +short` and `dig resolver.dnscrypt.info +short` to compare the output. Should be the same if your system is correctly configured to use the dnscrypt-proxy. (nslookup or drill can also be used) 
+1. Run `dig @yourSynologyIP -p53 resolver.dnscrypt.info +short` and `dig resolver.dnscrypt.info +short` to compare the output. Should be the same if your system is correctly configured to use the dnscrypt-proxy. (`nslookup` or `drill` can also be used) 
 2. Visit https://www.dnsleaktest.com to see the resolvers that you are using.
 
 
