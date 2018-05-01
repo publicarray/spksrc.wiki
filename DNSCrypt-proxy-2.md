@@ -28,3 +28,11 @@ On routers you need to download the spk file for the correct [architecture](http
 ## Optional: Network devices configuration
 
 [Cloudflare](https://1.1.1.1/#setup-instructions) has some good instructions on how to change your dns settings to point to a custom dns server. Instead of `1.1.1.1` you need to use your Synology's IP address. e.g. `192.168.1.1`
+
+## Optional: On your devices test that everything is working as expected.
+
+1. Run `dig @yourSynologyIP -p53 resolver.dnscrypt.info +short` and `dig resolver.dnscrypt.info +short` to compare the output. Should be the same if your system is correctly configured to use the dnscrypt-proxy. (nslookup or drill can also be used) 
+2. Visit https://www.dnsleaktest.com to see the resolvers that you are using.
+
+
+More tests: https://github.com/publicarray/ansible-role-unbound/wiki/DNS-Tests
