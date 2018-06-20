@@ -33,7 +33,34 @@ On routers you need to download the spk file for the correct [architecture](http
 
 To see which servers are resolving your queries you can visit [dnsleaktest.com](https://www.dnsleaktest.com)
 
-If you prefer the command line you can use `dig whoami.akamai.net`, `drill resolver.dnscrypt.org` or `nslookup whoami.ultradns.net` to find out which resolver is currently in use. Using the output the `SERVER` should be the IP address of the device running DNSCrypt-Proxy. The IP address in the `ANSWER SECTION` should be your preferred DNS resolver. Note that on anycast networks like `1.1.1.1` or `8.8.8.8` the IPs will differ and can checked by the [ASN](https://iptoasn.com/)
+If you prefer the command line you can use `dig whoami.akamai.net`, `drill resolver.dnscrypt.org` or `nslookup whoami.ultradns.net` to find out which resolver is currently in use. 
+
+Using the output the `SERVER` should be the IP address of the device running DNSCrypt-Proxy. The IP address in the `ANSWER SECTION` should be your preferred DNS resolver. Note that on anycast networks like `1.1.1.1` or `8.8.8.8` the IPs will differ and can checked by the [ASN](https://iptoasn.com/)
+
+Example:
+```
+$ drill whoami.akamai.net
+;; ->>HEADER<<- opcode: QUERY, rcode: NOERROR, id: 12996
+;; flags: qr rd ra ; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0 
+;; QUESTION SECTION:
+;; whoami.akamai.net.	IN	A
+
+;; ANSWER SECTION:
+whoami.akamai.net.	119	IN	A	35.201.20.179
+
+;; AUTHORITY SECTION:
+
+;; ADDITIONAL SECTION:
+
+;; Query time: 113 msec
+;; EDNS: version 0; flags: ; udp: 4096
+;; SERVER: 192.168.1.1
+;; WHEN: Wed Jun 20 20:43:26 2018
+;; MSG SIZE  rcvd: 79
+```
+
+* Here the `SERVER` is `192.168.1.1`. Which so happens to be my gateway and the device running dnscrypt-proxy.
+* The `ANSWER SECTION` has one of my chosen servers IP address: `whoami.akamai.net.	119	IN	A	35.201.20.179`
 
 If the DNS servers selected support DNSSEC you can test it [here](https://dnssec.vs.uni-due.de/).
 
