@@ -31,8 +31,10 @@ On routers you need to download the spk file for the correct [architecture](http
 
 ## Optional: On your devices test that everything is working as expected.
 
-1. Run `dig @yourSynologyIP -p53 resolver.dnscrypt.info +short` and `dig resolver.dnscrypt.info +short` to compare the output. Should be the same if your system is correctly configured to use the dnscrypt-proxy. (`nslookup` or `drill` can also be used) 
-2. Visit https://www.dnsleaktest.com to see the resolvers that you are using.
+To see which servers are resolving your queries you can visit [dnsleaktest.com](https://www.dnsleaktest.com)
 
+If you prefer the command line you can use `dig whoami.akamai.net`, `drill resolver.dnscrypt.org` or `nslookup whoami.ultradns.net` to find out which resolver is currently in use. Using the output the `SERVER` should be the IP address of the device running DNSCrypt-Proxy. The IP address in the `ANSWER SECTION` should be your preferred DNS resolver. Note that on anycast networks like `1.1.1.1` or `8.8.8.8` the IPs will differ and can checked by the [ASN](https://iptoasn.com/)
+
+If the DNS servers selected support DNSSEC you can test it [here](https://dnssec.vs.uni-due.de/).
 
 More tests: https://github.com/publicarray/ansible-role-unbound/wiki/DNS-Tests
