@@ -1,1 +1,1 @@
-Welcome to the spksrc wiki!
+You probably want to go here: https://github.com/SynoCommunity/spksrc/wiki/FAQ-DNSCrypt-proxy
