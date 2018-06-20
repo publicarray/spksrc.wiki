@@ -1,1 +1,1 @@
-You probably want to go here: https://github.com/SynoCommunity/spksrc/wiki/FAQ-DNSCrypt-proxy
+You probably want to go here: [SynoCommunity/spksrc/wiki/FAQ-DNSCrypt-proxy](https://github.com/SynoCommunity/spksrc/wiki/FAQ-DNSCrypt-proxy)
