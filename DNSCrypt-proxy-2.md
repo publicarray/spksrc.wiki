@@ -60,7 +60,7 @@ whoami.akamai.net.	119	IN	A	35.201.20.179
 ```
 
 * Here the `SERVER` is `192.168.1.1`. Which so happens to be my gateway and the device running dnscrypt-proxy.
-* The `ANSWER SECTION` has one of my chosen servers IP address: `whoami.akamai.net.	119	IN	A	35.201.20.179`
+* The `ANSWER SECTION` has one of my chosen servers IP address: `35.201.20.179`
 
 If the DNS servers selected support DNSSEC you can test it [here](https://dnssec.vs.uni-due.de/).
 
