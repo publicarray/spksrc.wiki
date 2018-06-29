@@ -3,7 +3,7 @@ Differences between SynoCommunity/spksrc and publicarray/spksrc
 * DNSCrypt-Proxy
 
   * Helpfile content
-    * specifically publicarray/spksrc includes the Installation section while SynoCommunity/spksrc links to the online wiki
+    * specifically publicarray/spksrc includes an Installation section while SynoCommunity/spksrc links to the online wiki
 * INFO file
   * on publicarray/spksrc only one of `firmware` (deprecated) or `os_min_ver` keys are present. (this is so the package is compliant with synology's review process)
   * on SynoCommunity/spksrc both keys are used for backwards compatibility and for correct listing on SynoCommunity/spkrepo
