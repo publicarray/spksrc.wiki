@@ -5,4 +5,5 @@ Differences between dnscrypt-proxy on SynoCommunity/spksrc and publicarray/spksr
 * INFO file
   * on publicarray/spksrc only one of `firmware` (deprecated) or `os_min_ver` keys are present. (this is so the package is compliant with synology's review process)
   * on SynoCommunity/spksrc both keys are used for backwards compatibility and for correct listing on SynoCommunity/spkrepo
-* publicarray/spksrc uses CircleCI for Continues integration, building and publishing the package onto github.
+* CircleCI 
+  * publicarray/spksrc uses CircleCI for Continues integration, building and publishing the package onto github.
