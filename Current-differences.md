@@ -1,4 +1,4 @@
-Differences between SynoCommunity/spksrc and publicarray/spksrc
+[Differences between SynoCommunity/spksrc and publicarray/spksrc](https://github.com/SynoCommunity/spksrc/compare/master...publicarray:master)
 
 * DNSCrypt-Proxy
 
