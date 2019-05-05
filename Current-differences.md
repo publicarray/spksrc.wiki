@@ -1,6 +1,6 @@
 [Differences between SynoCommunity/spksrc and publicarray/spksrc](https://github.com/SynoCommunity/spksrc/compare/master...publicarray:master)
 
-* DNSCrypt-Proxy
+* dnscrypt-Proxy
 
   * Helpfile content
     * specifically publicarray/spksrc includes an Installation section while SynoCommunity/spksrc links to the online wiki
